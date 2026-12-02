@@ -1,5 +1,5 @@
-## Interface: 120100, 120105
-## Version: 12.1.5
+## Interface: 120100, 120105, 120107
+## Version: 12.1.7
 ## Title: Borderless
 ## Title-frFR: Borderless
 ## Title-deDE: Borderless
